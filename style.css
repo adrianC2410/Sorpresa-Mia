@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap');
+:root{--deep:#102b1c;--green:#286b38;--lime:#a8d96b;--cream:#fff1cf;--ink:#3b2b1d;--gold:#f5ce72}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0%,#3d7544,#142d20 70%);font-family:Nunito,system-ui,sans-serif;color:#fff;display:flex;justify-content:center;padding:18px;overflow-x:hidden}
+.app{width:min(100%,620px);min-height:calc(100vh - 36px);display:flex;flex-direction:column;position:relative;z-index:1}
+.topline{text-align:center;letter-spacing:2px;font-size:.72rem;font-weight:900;color:#e5d6a6;margin:8px 0 18px}
+.screen{display:none;flex:1;min-height:650px;align-items:center;justify-content:center;flex-direction:column;text-align:center;animation:appear .55s ease both}
+.screen.active{display:flex}
+.parchment{width:min(100%,510px);background:linear-gradient(145deg,#fff5dc,#f2dcae);color:var(--ink);padding:clamp(24px,6vw,42px);border:5px solid #c69a55;border-radius:22px;box-shadow:0 15px 35px #07170f99, inset 0 0 0 2px #fff9e8;position:relative}
+.parchment:before{content:"✦";position:absolute;top:12px;right:17px;color:#a47b37;font-size:22px}
+.wide{max-width:560px}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.72rem;font-weight:900;color:#7a5a2d;margin:0 0 12px}
+h1,h2{font-family:"Playfair Display",Georgia,serif;line-height:1.12;margin:0 0 16px;color:#245a31}
+h1{font-size:clamp(2.5rem,9vw,4.2rem)}h1 span{color:#8b4b86}
+h2{font-size:clamp(1.9rem,7vw,2.7rem)}
+p{font-size:1.08rem;line-height:1.58;margin:12px 0}
+.primary{border:0;border-radius:999px;background:linear-gradient(#77bd45,#286b32);color:white;font:900 1rem Nunito,sans-serif;padding:15px 22px;margin-top:20px;box-shadow:0 5px 0 #16451f,0 9px 18px #14200f55;cursor:pointer;min-height:54px}
+.primary:active,.giftbox:active{transform:translateY(3px);box-shadow:0 2px 0 #16451f}
+.primary span{margin-left:8px}
+.scene{width:100%;min-height:620px;border-radius:28px;overflow:hidden;position:relative;display:flex;align-items:flex-end;justify-content:center;padding:22px 14px;background:linear-gradient(#173d2b55,#142d20aa),radial-gradient(circle at 20% 25%,#d8c47a55,transparent 25%),linear-gradient(145deg,#52764a,#1d452d 60%,#122b1d);box-shadow:0 18px 35px #06150e99}
+.scene:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 20% 100%,#8da34a55,transparent 45%),radial-gradient(ellipse at 90% 80%,#b0b45a44,transparent 35%);pointer-events:none}
+.moon{position:absolute;top:28px;right:35px;font-size:4rem;color:#f9e9b0}
+.cottage{position:absolute;top:90px;left:22px;font-size:5rem;filter:drop-shadow(0 8px 7px #1118)}
+.character{position:absolute;top:140px;font-size:clamp(7rem,28vw,11rem);filter:drop-shadow(0 12px 10px #09170c99);animation:bob 3s ease-in-out infinite}
+.shrek{left:50%;transform:translateX(-50%)}
+.scene .parchment{z-index:1}
+.friends{display:flex;justify-content:space-around;gap:12px;margin:14px 0 22px}
+.friends div{display:flex;flex-direction:column;gap:5px;font-size:.9rem;color:#604b2c}
+.friends span{font-size:clamp(3.4rem,15vw,5rem);filter:drop-shadow(0 5px 4px #49351a33)}
+.donkey{font-size:8rem;filter:drop-shadow(0 10px 10px #0005);animation:bob 2.8s ease-in-out infinite;margin-bottom:12px}
+.emphasis{font-weight:900;color:#286b38}
+.sparkle{font-size:2rem;color:#f9d978;letter-spacing:8px;margin-bottom:18px;animation:twinkle 1.5s infinite alternate}
+.subtitle{margin-top:-6px;color:#f5e8c5}
+.giftbox{border:0;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;color:white}
+.gift-emoji{font-size:clamp(8rem,30vw,12rem);filter:drop-shadow(0 12px 15px #07170f99);animation:bob 2s infinite}
+.gift-label{background:linear-gradient(#7ecb4e,#286b32);padding:13px 30px;border-radius:999px;font-weight:900;box-shadow:0 5px 0 #16451f;font-size:1.1rem}
+.hint{font-size:.95rem;color:#e9e1c7}
+.letter{text-align:left}
+.letter h2{text-align:center}
+.letter p{font-size:1rem}
+.signature{font-family:"Playfair Display",Georgia,serif;font-size:1.6rem!important;font-weight:800;color:#286b38;text-align:center}
+.hug{font-size:4.5rem;line-height:1.35;margin-bottom:18px;filter:drop-shadow(0 8px 10px #0005)}
+.hug span{font-size:3.5rem}
+.sunset{width:100%;padding:14px;border-radius:26px;background:linear-gradient(180deg,#a75f6b,#e9a45f 45%,#34583c);box-shadow:0 18px 35px #06150e99}
+.mom-letter{background:linear-gradient(145deg,#fff6e3,#f4dfb8)}
+footer{text-align:center;color:#e6d7a7;font-size:.8rem;padding:16px}
+.fireflies{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#f7e6a8 1px,transparent 2px),radial-gradient(#d8ef9a 1px,transparent 2px);background-size:110px 130px,170px 190px;background-position:0 0,45px 70px;opacity:.25;animation:drift 14s linear infinite}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@keyframes twinkle{from{opacity:.55;transform:scale(.96)}to{opacity:1;transform:scale(1.04)}}
+@keyframes drift{to{background-position:110px 130px,215px 260px}}
+@media(max-width:480px){body{padding:10px}.screen{min-height:600px}.scene{min-height:610px}.parchment{padding:24px 20px}.letter p{font-size:.96rem}.topline{font-size:.65rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+
+.speech{background:#fff9e9;border:1px solid #d8bd83;border-radius:16px;padding:12px 16px;margin:12px 0;text-align:left;box-shadow:0 3px 8px #5d45201a}
+.speech p{margin:5px 0 0;font-size:1rem}
+.speaker{display:block;font-weight:900;color:#286b38;font-size:.92rem;letter-spacing:.2px}

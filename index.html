@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183d25">
+  <title>Una aventura para Mía 💚</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="fireflies" aria-hidden="true"></div>
+  <main class="app">
+    <div class="topline"><span>✨ UNA AVENTURA MUY ESPECIAL ✨</span></div>
+
+    <section class="screen active" id="welcome">
+      <div class="scene swamp">
+        <div class="moon">☾</div>
+        <div class="cottage">🏡</div>
+        <div class="character shrek">🧌</div>
+        <div class="parchment">
+          <p class="eyebrow">Un mensaje del pantano</p>
+          <h1>¡Buenos días,<br><span>Mía!</span> 💚</h1>
+          <p>Shrek, Fiona y Burro tienen una sorpresa preparada especialmente para ti.</p>
+          <button class="primary" data-next="friends">¡Comenzar la aventura! <span>➜</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="friends">
+      <div class="parchment wide">
+        <p class="eyebrow">¡Qué alegría verte!</p>
+        <div class="friends" aria-label="Tres amigos del pantano">
+          <div><span>🧌</span><b>Shrek</b></div>
+          <div><span>🫏</span><b>Burro</b></div>
+          <div><span>👑</span><b>Fiona</b></div>
+        </div>
+        <div class="speech"><span class="speaker">🧌 Shrek dice:</span><p>¡Bienvenida a nuestro pantano, Mía! Hoy tenemos algo importante que decirte.</p></div>
+        <div class="speech"><span class="speaker">🫏 Burro dice:</span><p>¡Y yo estoy emocionadísimo! Porque esta sorpresa es solamente para ti.</p></div>
+        <div class="speech"><span class="speaker">👑 Fiona dice:</span><p>Queremos que recuerdes lo maravillosa que eres. 💚</p></div>
+        <button class="primary" data-next="burro">¡Quiero escuchar! 💚 <span>➜</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="burro">
+      <div class="donkey">🫏</div>
+      <div class="parchment">
+        <p class="eyebrow">Burro te quiere contar algo</p>
+        <span class="speaker">🫏 Burro:</span>
+        <h2>¡Mía, qué niña tan bonita!</h2>
+        <p>Tu sonrisa alegra el mundo. Eres divertida, valiente, inteligente y tienes una forma única de hacer felices a quienes te rodean.</p>
+        <p class="emphasis">¡Nunca olvides lo especial que eres! 💚</p>
+        <button class="primary" data-next="gift">Tengo una sorpresa… 🎁 <span>➜</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="gift">
+      <div class="sparkle">✦ ✧ ✨ ✧ ✦</div>
+      <h2>¡Es hora de tu sorpresa, Mía!</h2>
+      <p class="subtitle">Shrek guardó algo muy especial para ti.</p>
+      <button class="giftbox" id="openGift" aria-label="Abrir el regalo">
+        <span class="gift-emoji">🎁</span><span class="gift-label">Toca el regalo</span>
+      </button>
+      <p class="hint" id="giftHint">Toca el regalo para descubrir tu mensaje 💚</p>
+    </section>
+
+    <section class="screen" id="message">
+      <div class="parchment letter">
+        <p class="eyebrow">Shrek tiene una carta para ti</p>
+        <span class="speaker">🧌 Shrek:</span>
+        <h2>Querida Mía: 💚</h2>
+        <p>¿Sabes algo? Eres una niña verdaderamente hermosa. Tu sonrisa tiene una magia especial, tus ojitos iluminan los días y tu manera de ser hace que el mundo sea un poquito más bonito.</p>
+        <p><strong>Eres tan valiosa, tan importante y tan capaz como cualquier otra niña.</strong></p>
+        <p>Puede que algunas cosas te tomen un poquito más de tiempo y que tu camino tenga retos diferentes, pero eso jamás significa que seas menos.</p>
+        <p>Tu discapacidad no define quién eres, no limita tus sueños y mucho menos determina hasta dónde puedes llegar.</p>
+        <button class="primary" data-next="strength">Quiero seguir leyendo 💚 <span>➜</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="strength">
+      <div class="parchment letter">
+        <p class="eyebrow">Fiona quiere decirte algo importante</p>
+        <span class="speaker">👑 Fiona:</span>
+        <h2>¡Tú puedes, Mía!</h2>
+        <p>Nunca permitas que nadie te haga sentir pequeña, que te diga que no puedes o que te haga creer que vales menos.</p>
+        <p>Mereces que te quieran, te respeten, te escuchen y te den la oportunidad de mostrar todo lo que llevas dentro.</p>
+        <p>Si algún día el mundo no entiende lo maravillosa que eres, recuerda que no tienes que demostrarle nada a nadie para merecer amor.</p>
+        <p class="emphasis">Sigue sonriendo, jugando, aprendiendo y soñando. No tienes que ser como nadie más… ¡Ser Mía es más que suficiente! 👑</p>
+        <button class="primary" data-next="friends-final">Un abrazo de tus amigos 🫶 <span>➜</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="friends-final">
+      <div class="hug">🧌 💚 👑<br><span>🫏</span></div>
+      <div class="parchment">
+        <h2>Un mensaje de los tres</h2>
+        <div class="speech"><span class="speaker">🧌 Shrek:</span><p>¡Nunca olvides lo fuerte y maravillosa que eres, Mía!</p></div>
+        <div class="speech"><span class="speaker">🫏 Burro:</span><p>¡Y que nunca te falten motivos para reír a carcajadas!</p></div>
+        <div class="speech"><span class="speaker">👑 Fiona:</span><p>Siempre mereces amor, respeto y la oportunidad de cumplir tus sueños.</p></div>
+        <p class="signature">Con muchísimo cariño,<br>Shrek, Fiona y Burro 💚</p>
+        <button class="primary" data-next="daniela">Hay algo más… 💌 <span>➜</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="daniela">
+      <div class="sunset">
+        <div class="parchment letter mom-letter">
+          <p class="eyebrow">Y unas palabras para Daniela</p>
+          <span class="speaker">💚 Unas palabras de Shrek, Fiona y Burro:</span>
+          <h2>Daniela… ❤️</h2>
+          <p>Gracias por ser la mamá que acompaña, guía y ama a Mía. Ojalá nunca olvides lo valiosa que es tu pequeña y lo afortunada que es de tener a alguien que camina a su lado.</p>
+          <p>Quizá algún día Mía no recuerde cada palabra de este mensaje, pero ojalá siempre recuerde cuánto amor la rodeó y que nunca tuvo que ser diferente para ser extraordinaria.</p>
+          <p>Que nunca le falten personas que crean en ella, que celebren cada logro y que le recuerden que sus sueños también merecen todo el espacio del mundo.</p>
+          <p class="emphasis">Mía es una niña maravillosa. Y acompañarla mientras descubre todo lo que puede llegar a ser, es un regalo inmenso. 💚</p>
+          <button class="primary" data-next="welcome">Volver a la aventura ✨</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>Hecho con mucho cariño 💚</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
